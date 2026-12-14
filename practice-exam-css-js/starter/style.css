@@ -1,0 +1,50 @@
+/* ISTE 240 Practice Practical - put your CSS below */
+
+/* base styles (given) */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+#page {
+	display: flex;
+}
+
+#sidebar {
+	width: 180px;
+	flex-shrink: 0;
+	background-color: #f3e2a9;
+	padding: 10px;
+}
+
+#content {
+	flex: 1;
+	padding: 20px;
+}
+
+.card {
+	background-color: #eeeeee;
+	padding: 20px;
+	border-radius: 10px;
+}
+
+#box {
+	width: 60px;
+	height: 60px;
+	background-color: orange;
+	text-align: center;
+	line-height: 60px;
+}
+
+.error {
+	color: red;
+	font-size: 0.9em;
+}
+
+
+/* ===== YOUR CSS STARTS HERE ===== */
+

@@ -1,0 +1,219 @@
+/* ============================================================
+   ISTE 240 - ANIMATIONS & TRANSITIONS (Week 2)
+   Copy the block you need. Each one is self-contained.
+   ============================================================ */
+
+
+/* ---------- TRANSITIONS (change on :hover) ----------
+   transition: property duration timing-function delay;
+   Put the transition on the NORMAL state, not the :hover. */
+
+/* color fade (same idea as Exercise 2 .grouping) */
+.fade-bg {
+	background-color: #4f6d0b;
+	transition: background-color 1s ease;
+}
+.fade-bg:hover {
+	background-color: #7d2a8c;
+}
+
+/* grow on hover */
+.grow {
+	transition: transform 0.3s ease;
+}
+.grow:hover {
+	transform: scale(1.1);
+}
+
+/* lift up + shadow (cards) */
+.lift {
+	transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.lift:hover {
+	transform: translateY(-8px);
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* rotate on hover */
+.spin-hover {
+	transition: transform 0.5s ease-in-out;
+}
+.spin-hover:hover {
+	transform: rotate(360deg);
+}
+
+/* transition EVERYTHING that changes */
+.all-change {
+	transition: all 0.5s ease;
+}
+.all-change:hover {
+	background-color: orange;
+	color: white;
+	border-radius: 20px;
+	padding-left: 20px;
+}
+
+/* link underline slide-in */
+.underline-link {
+	text-decoration: none;
+	background-image: linear-gradient(currentColor, currentColor);
+	background-size: 0% 2px;
+	background-position: left bottom;
+	background-repeat: no-repeat;
+	transition: background-size 0.3s ease;
+}
+.underline-link:hover {
+	background-size: 100% 2px;
+}
+
+
+/* ---------- KEYFRAME ANIMATIONS (run on their own) ----------
+   animation: name duration timing-function delay iteration-count direction fill-mode;
+   Example: animation: slideIn 1s ease-out 0s 1 normal forwards; */
+
+/* fade in on page load */
+@keyframes fadeIn {
+	from { opacity: 0; }
+	to   { opacity: 1; }
+}
+.fade-in {
+	animation: fadeIn 2s ease-in;
+}
+
+/* slide in from the left */
+@keyframes slideInLeft {
+	from { transform: translateX(-100%); opacity: 0; }
+	to   { transform: translateX(0);     opacity: 1; }
+}
+.slide-in-left {
+	animation: slideInLeft 1s ease-out;
+}
+
+/* slide down from the top */
+@keyframes slideDown {
+	from { transform: translateY(-50px); opacity: 0; }
+	to   { transform: translateY(0);     opacity: 1; }
+}
+.slide-down {
+	animation: slideDown 0.8s ease-out;
+}
+
+/* pulse forever (buttons) */
+@keyframes pulse {
+	0%   { transform: scale(1); }
+	50%  { transform: scale(1.1); }
+	100% { transform: scale(1); }
+}
+.pulse {
+	animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* bounce */
+@keyframes bounce {
+	0%, 100% { transform: translateY(0); }
+	50%      { transform: translateY(-30px); }
+}
+.bounce {
+	animation: bounce 1s ease infinite;
+}
+
+/* shake (error effect) */
+@keyframes shake {
+	0%, 100% { transform: translateX(0); }
+	20%, 60% { transform: translateX(-10px); }
+	40%, 80% { transform: translateX(10px); }
+}
+.shake {
+	animation: shake 0.5s;
+}
+
+/* spin forever (loader) */
+@keyframes spin {
+	from { transform: rotate(0deg); }
+	to   { transform: rotate(360deg); }
+}
+.spin {
+	animation: spin 2s linear infinite;
+}
+.loader {
+	width: 40px;
+	height: 40px;
+	border: 5px solid #ddd;
+	border-top-color: blue;
+	border-radius: 50%;
+	animation: spin 1s linear infinite;
+}
+
+/* cycle through colors */
+@keyframes colorCycle {
+	0%   { background-color: red; }
+	33%  { background-color: green; }
+	66%  { background-color: blue; }
+	100% { background-color: red; }
+}
+.color-cycle {
+	animation: colorCycle 4s linear infinite;
+}
+
+/* move a box across and back (uses position: relative + left) */
+@keyframes moveAcross {
+	0%   { left: 0px; }
+	50%  { left: 300px; }
+	100% { left: 0px; }
+}
+.move-across {
+	position: relative;
+	animation: moveAcross 3s ease-in-out infinite;
+}
+
+/* move around a square path */
+@keyframes squarePath {
+	0%   { left: 0;     top: 0; }
+	25%  { left: 200px; top: 0; }
+	50%  { left: 200px; top: 200px; }
+	75%  { left: 0;     top: 200px; }
+	100% { left: 0;     top: 0; }
+}
+.square-path {
+	position: relative;
+	animation: squarePath 4s linear infinite;
+}
+
+/* typewriter text (set width in ch = number of characters) */
+@keyframes typing {
+	from { width: 0; }
+	to   { width: 20ch; }
+}
+.typewriter {
+	overflow: hidden;
+	white-space: nowrap;
+	border-right: 2px solid black;
+	width: 20ch;
+	animation: typing 3s steps(20);
+}
+
+/* stay on the last frame instead of snapping back */
+.stay-at-end {
+	animation-fill-mode: forwards;
+}
+
+/* run on hover only */
+.animate-on-hover:hover {
+	animation: shake 0.5s;
+}
+
+/* pause an animation on hover */
+.pause-on-hover:hover {
+	animation-play-state: paused;
+}
+
+/* long-hand version if the exam asks for each property */
+.longhand-example {
+	animation-name: bounce;
+	animation-duration: 2s;
+	animation-timing-function: ease-in-out;
+	animation-delay: 1s;
+	animation-iteration-count: 3;      /* or infinite */
+	animation-direction: alternate;    /* normal | reverse | alternate */
+	animation-fill-mode: forwards;     /* none | forwards | backwards | both */
+}

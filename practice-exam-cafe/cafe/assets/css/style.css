@@ -1,0 +1,97 @@
+/* Campus Cafe */
+body {
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+	padding: 20px;
+}
+
+/* ---------- 5.1 header stays at the top ---------- */
+header {
+	position: sticky;
+	top: 0;
+	z-index: 100;
+	background-color: #4b2e1e;
+	color: white;
+	padding: 10px 20px;
+}
+
+nav a {
+	color: white;
+	margin-right: 15px;
+}
+
+/* ---------- 5.2 heading slides in from the top on load ---------- */
+@keyframes slideDown {
+	from { transform: translateY(-100%); opacity: 0; }
+	to   { transform: translateY(0);     opacity: 1; }
+}
+
+header h1 {
+	margin: 0 0 5px;
+	animation: slideDown 0.8s ease-out;
+}
+
+/* ---------- 5.3 3-column grid ---------- */
+.cards {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+
+/* ---------- 5.4 card + hover transition ---------- */
+.card {
+	position: relative;              /* anchor for the badge */
+	background-color: #f3ece4;
+	padding: 20px;
+	border-radius: 10px;
+	transition: transform 0.4s ease, background-color 0.4s ease;
+}
+
+.card:hover {
+	transform: scale(1.05);
+	background-color: #ffe8c2;
+}
+
+/* ---------- 5.5 price badge in the top-right corner ---------- */
+.badge {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	background-color: #4b2e1e;
+	color: white;
+	padding: 3px 8px;
+	border-radius: 10px;
+}
+
+/* ---------- 5.6 messages (used in Step 7) ---------- */
+.error {
+	color: red;
+}
+
+.success {
+	color: green;
+	font-weight: bold;
+}
+
+/* ---------- 5.7 media queries: always last ---------- */
+@media screen and (max-width: 768px) {
+	.cards {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media screen and (max-width: 500px) {
+	.cards {
+		grid-template-columns: 1fr;
+	}
+	nav a {
+		display: block;
+		margin: 5px 0;
+	}
+	header h1 {
+		font-size: 1.4em;
+	}
+}

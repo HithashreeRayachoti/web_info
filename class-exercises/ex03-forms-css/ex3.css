@@ -1,0 +1,82 @@
+
+body {
+	font-family: arial, helvetica, serif;
+	background-color: #f3e2a9;
+	padding: 2em;
+	margin: 0;
+}
+
+
+#logo {
+	float: left;
+	width: 50px;
+	margin-right: 10px;
+}
+
+nav ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+nav li {
+	float: left;
+	width: 8em;
+	text-align: center;
+	cursor: default;
+	background-color: white;
+	border: 1px solid #7d6340;
+	border-width: 0px 0px 1px 0px;
+}
+
+nav li a {
+	display: block;
+	font-weight: bold;
+	color: green;
+	text-decoration: none;
+	padding: 0.2em 10px;
+}
+
+nav li a:hover {
+	background-color: orange;
+	cursor: pointer;
+}
+
+h2 {
+	clear: both;
+	color: blue;
+	font-style: italic;
+}
+
+form p {
+	margin: 0.5em 0;
+}
+
+label {
+	font-weight: bold;
+	color: blue;
+}
+
+fieldset {
+	width: 20em;
+	border: 1px solid #7d6340;
+	margin: 1em 0;
+	padding: 0.5em;
+}
+
+legend {
+	font-weight: bold;
+	color: blue;
+}
+
+input[type="submit"] {
+	background-color: blue;
+	color: white;
+	border: 0;
+	padding: 0.5em 1em;
+	cursor: pointer;
+}
+
+input[type="submit"]:hover {
+	background-color: orange;
+}

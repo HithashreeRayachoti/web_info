@@ -1,0 +1,91 @@
+/* Hithashree - ISTE 240 - Exercise 2 */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#page {
+    display: flex;
+    min-height: 100vh;
+}
+
+#sidebar {
+    width: 70px;
+    flex-shrink: 0;
+    background-image: url(side.jpg);
+    background-repeat: repeat-y;
+    background-position: top left;
+    background-size: 70px auto;
+}
+
+#content {
+    flex: 1;
+    padding: 20px;
+}
+
+#content h1 {
+    font-size: 24px;
+    color: #4f6d0b;
+    margin-top: 0;
+    border-bottom: 2px solid #dddddd;
+    padding-bottom: 10px;
+}
+
+#groupings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 460px;
+}
+
+.grouping {
+    position: relative;
+    width: 220px;
+    height: 150px;
+    background-color: #4f6d0b;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 1s ease;
+}
+
+.grouping:hover {
+    background-color: #7d2a8c;
+}
+
+.asterisk {
+    position: absolute;
+    top: 5px;
+    left: 20px;
+    font-size: 120px;
+    line-height: 1;
+    color: #a4d117;
+    text-shadow: 3px 3px 3px #ffff00;
+}
+
+.name {
+    position: absolute;
+    top: 62px;
+    left: 70px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #c193e8;
+}
+
+@media screen and (max-width: 600px) {
+    #groupings {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    #sidebar {
+        display: none;
+    }
+}

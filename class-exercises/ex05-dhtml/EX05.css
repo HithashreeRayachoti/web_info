@@ -1,0 +1,8 @@
+/* Hithashree Rayachoti */
+/* ISTE240 Exercise 5-stylesheet */
+
+/* moves everything a bit and changes the font */
+body {
+	margin-left: 100px;
+	font-family: Arial, sans-serif;
+}

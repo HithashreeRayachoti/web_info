@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>exercise 03- Menu and Forms</title>
+	<link rel="stylesheet" href="ex3.css"/>
+</head>
+
+<body>
+	<img src="logo.webp" alt="logo" id="logo" />
+	<nav>
+		<ul>
+			<li><a href="#">Home</a></li>
+			<li><a href="#">Activities</a></li>
+			<li><a href="#">Food</a></li>
+			<li><a href="#">Rest</a></li>
+			<li><a href="#">People</a></li>
+			<li><a href="#">Feedback</a></li>
+		</ul>
+	</nav>
+
+	<h2>Please tell us about your visit:</h2>
+	<hr/>
+
+	<form action="ex03.html" method="get">
+		<p>
+			<label for="howMany">How many in your group?</label>
+			<input type="number" name="howMany" id="howMany" value="1" min="1" />
+		</p>
+		<p>
+			<label for="whenVisit">When did you Visit?</label>
+			<input type="date" name="whenVisit" id="whenVisit" />
+		</p>
+
+		<!-- fieldseting the radio bullets -->
+		<fieldset>
+			<legend>Favorite Place</legend>
+			<input type="radio" name="favPlace" id="baseball" value="Baseball Field" />
+			<label for="baseball">Baseball Field</label><br/>
+
+			<input type="radio" name="favPlace" id="museum" value="Museum" />
+			<label for="museum">Museum</label><br/>
+
+			<input type="radio" name="favPlace" id="luigis" value="Luigis Italian Resturant" />
+			<label for="luigis">Luigis Italian Resturant</label><br/>
+
+			<input type="radio" name="favPlace" id="momshotel" value="Moms Hotel" />
+			<label for="momshotel">Mom's Hotel</label><br/>
+
+			<input type="radio" name="favPlace" id="hostel" value="The Youth Hostel" />
+			<label for="hostel">The Youth Hostel</label>
+		</fieldset>
+
+		<p>
+			<label for="rating">Overall Rate your visit to our small town:</label><br/>
+			<input type="range" name="rating" id="rating" min="0" max="10" value="5" />
+		</p>
+
+		<input type="submit" value="Submit" />
+	</form>
+</body>
+</html>
+
+
+

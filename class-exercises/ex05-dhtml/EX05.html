@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!-- Hithashree Rayachoti -->
+<!-- ISTE240 Exercise 5 -->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>ISTE240 Exercise 5 - Dynamic HTML</title>
+	<link rel="stylesheet" href="EX05.css">
+	<script src="EX05.js"></script>
+</head>
+<body>
+	<h1>Exercise 5</h1>
+
+	<!-- ans 5a -->
+	<div>
+		<h2>JavaScript Exercise 5a</h2>
+		<p id="mover" style="position: relative; left: 0px;">I Move</p>
+		<button onclick="moveText()">Move the Text</button>
+	</div>
+	<hr>
+
+	<!-- Exercise 5b -->
+	<div>
+		<p class="exerTitle">JavaScript Exercise 5b </p>
+		<form id="regForm">
+			<input type="text" id="fname" placeholder = "boo"><br>
+			<input type="text" id="lname" placeholder = "Radley"><br>
+			<input type="checkbox" id="dog">I have a dog. (Check if you do)<br>
+			<input type="text" id="major" placeholder = "major"><br>
+			<input type="button" onclick="howmany();" value="Count of inputs">
+		</form>
+	</div>
+	<hr>
+
+	<!-- ans 5c -->
+	<div id="colorDiv">
+		<h2>JavaScript Exercise 5c</h2>
+		<form>
+			<select id="mySelect">
+				<option>Red</option>
+				<option>Green</option>
+				<option>Blue</option>
+				<option>Yellow</option>
+				<option>Pink</option>
+				<option>Violet</option>
+			</select>
+			<input type="button" onclick="colorchanger()" value="Change Color">
+		</form>
+	</div>
+	<hr>
+
+	<!-- ans 5d -->
+	<div>
+		<h2>JavaScript Exercise 5d</h2>
+		<p id="rb" onmouseover="hoverColor()">This sentence will change to the selected color when you mouseover it.</p>
+	</div>
+	<hr>
+
+	<!-- ans 5e -->
+	<div>
+		<h2>JavaScript Exercise 5e</h2>
+		<form>
+			<input type="text" id="firstoperand" placeholder="First Operand"><br>
+			<input type="text" id="secondoperand" placeholder="Second Operand"><br>
+			<input type="button" onclick="divide()" value="Divide">
+			<input type="button" onclick="multiply()" value="Multiply">
+			<p>The answer: <span id="result"></span></p>
+		</form>
+	</div>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+/* ============================================================
+   ISTE 240 - RESPONSIVE / MEDIA QUERIES (Week 2)
+   DON'T FORGET this in the HTML <head>:
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   ============================================================ */
+
+* {
+	box-sizing: border-box;
+}
+
+/* ---------- flex row of cards that stacks on small screens ---------- */
+.row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+.col {
+	flex: 1;             /* equal widths */
+	min-width: 200px;
+}
+
+/* ---------- two-column layout: sidebar + content ---------- */
+#page {
+	display: flex;
+	min-height: 100vh;
+}
+#sidebar {
+	width: 200px;
+	flex-shrink: 0;
+}
+#content {
+	flex: 1;
+	padding: 20px;
+}
+
+/* ---------- 3-column grid ---------- */
+.grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 20px;
+}
+
+/* ---------- responsive image ---------- */
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+
+/* ============ MEDIA QUERIES (desktop-first: max-width) ============ */
+
+/* tablet */
+@media screen and (max-width: 768px) {
+	.grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	#page {
+		flex-direction: column;   /* sidebar goes on top */
+	}
+	#sidebar {
+		width: 100%;
+	}
+}
+
+/* phone */
+@media screen and (max-width: 500px) {
+	.grid {
+		grid-template-columns: 1fr;
+	}
+	.row {
+		flex-direction: column;   /* stack the cards */
+	}
+	#sidebar {
+		display: none;            /* hide it */
+	}
+	h1 {
+		font-size: 1.5em;
+	}
+	nav li {
+		float: none;              /* stack a floated nav */
+		width: 100%;
+	}
+}
+
+
+/* ============ MOBILE-FIRST version (min-width) ============
+   Write phone styles normally, then ADD for bigger screens. */
+.mf-box {
+	width: 100%;
+}
+@media screen and (min-width: 600px) {
+	.mf-box {
+		width: 50%;
+	}
+}
+@media screen and (min-width: 1000px) {
+	.mf-box {
+		width: 33.33%;
+	}
+}
+
+/* between two sizes */
+@media screen and (min-width: 501px) and (max-width: 768px) {
+	body {
+		background-color: lightyellow;
+	}
+}
+
+/* landscape / portrait */
+@media screen and (orientation: landscape) {
+	.only-portrait { display: none; }
+}
+
+/* print styles */
+@media print {
+	nav, footer, .no-print { display: none; }
+	body { color: black; background: white; }
+}
+
+/* hamburger-style: show/hide pieces by screen size */
+.mobile-only { display: none; }
+@media screen and (max-width: 600px) {
+	.mobile-only  { display: block; }
+	.desktop-only { display: none; }
+}

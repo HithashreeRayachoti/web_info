@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Hithashree Rayachoti -->
+<!-- 10/4/2026 -->
+<!-- ISTE240 Exercise 4 - JavaScript Part 1 -->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>ISTE240 Exercise 4 - JavaScript Part 1</title>
+	<link rel="stylesheet" href="EX04.css">
+	<script src="EX04.js"></script>
+</head>
+<body>
+	<h1>Exercise 4</h1>
+
+	<!-- 4a -->
+	<div>
+		<h2>JavaScript Exercise 4a</h2>
+		<p id="text">This style of this paragraph will change when you click the button below.</p>
+	</div>
+	<div>
+		<button id="styleMe" onclick="jsStyle()">Change Style</button>
+	</div>
+
+	<hr>
+
+	<!-- 4b -->
+	<h2>JavaScript Exercise 4b</h2>
+	<form id="regForm">
+		First name: <input type="text" id="fname" value="Boo"><br>
+		Last name: <input type="text" id="lname" value="Radley"><br>
+		<input type="button" onclick="getFormValues();" value="Submit">
+	</form>
+
+	<hr>
+
+	<!-- 4c -->
+	<h2>JavaScript Exercise 4c</h2>
+	<form>
+		<select id="mySelect">
+			<option>Red</option>
+			<option>Green</option>
+			<option>Blue</option>
+			<option>Yellow</option>
+			<option>Orange</option>
+			<option>Purple</option>
+		</select>
+		<input type="button" onclick="getOptions()" value="Display the Options">
+	</form>
+
+	<hr>
+
+	<!-- 4d -->
+	<div>
+		<h2>JavaScript Exercise 4d</h2>
+	</div>
+	<div>
+		<p id="rb" onmouseover="turnRed()" onmouseout="turnBlack()">This sentence will turn red when you mouseover it.</p>
+	</div>
+
+	<hr>
+
+	<!-- 4e -->
+	<div>
+		<h2>JavaScript Exercise 4e</h2>
+	</div>
+	<form>
+		<input type="text" id="firstoperand" placeholder="First Operand"><br>
+		<input type="text" id="secondoperand" placeholder="Second Operand"><br>
+		<input type="button" onclick="divide()" value="Divide">
+		<input type="button" onclick="multiply()" value="Multiply">
+		<p>The answer: <span id="result"></span></p>
+	</form>
+
+</body>
+</html>

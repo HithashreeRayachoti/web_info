@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!-- ISTE 240 Practice Practical -->
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<!-- TODO (C1): viewport meta tag -->
+	<title>ISTE 240 Practice Practical - Campus Events</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js"></script>
+</head>
+<body>
+
+	<header id="topbar">
+		<h1>RIT Campus Events</h1>
+	</header>
+
+	<div id="page">
+		<aside id="sidebar">
+			<h3>Quick Links</h3>
+			<ul>
+				<li><a href="#cards">Featured</a></li>
+				<li><a href="#eventSection">Event List</a></li>
+				<li><a href="#moverSection">Mover</a></li>
+				<li><a href="#formSection">Sign Up</a></li>
+			</ul>
+		</aside>
+
+		<main id="content">
+			<h2 id="subtitle">Featured this week</h2>
+
+			<!-- ===== Parts A, B, C ===== -->
+			<div id="cards">
+				<div class="card">
+					<span class="badge">NEW</span>
+					<h3>Hackathon</h3>
+					<p>24 hours of building. Free food.</p>
+				</div>
+				<div class="card">
+					<span class="badge">NEW</span>
+					<h3>Career Fair</h3>
+					<p>Bring your resume to the Gordon Field House.</p>
+				</div>
+				<div class="card">
+					<span class="badge">NEW</span>
+					<h3>Hockey Night</h3>
+					<p>Tigers vs. rivals at the Gene Polisseni Center.</p>
+				</div>
+			</div>
+
+			<p><button id="registerBtn">Register</button></p>
+			<div id="spinner"></div>
+
+			<hr>
+
+			<!-- ===== Part D ===== -->
+			<section id="eventSection">
+				<h2>Event List</h2>
+				<input type="text" id="eventInput" placeholder="Event name">
+				<button>Add Event</button> <!-- TODO (D1): onclick -->
+				<button>Highlight All</button> <!-- TODO (D5): onclick -->
+				<p id="eventMsg"></p>
+				<ul id="eventList"></ul>
+				<p>Events: <span id="eventCount">0</span></p>
+				<p>
+					Theme:
+					<select id="themeSelect"> <!-- TODO (D4): onchange -->
+						<option>White</option>
+						<option>LightBlue</option>
+						<option>LightGreen</option>
+						<option>Lavender</option>
+						<option>MistyRose</option>
+					</select>
+				</p>
+			</section>
+
+			<hr>
+
+			<!-- ===== Part E ===== -->
+			<section id="moverSection">
+				<h2>Mover</h2>
+				<div id="box" style="position: relative; left: 0px;">BOX</div>
+				<p>
+					<!-- TODO (E1-E3): onclick for each button -->
+					<button>Step Left</button>
+					<button>Step Right</button>
+					<button>Start</button>
+					<button>Stop</button>
+				</p>
+				<button>Show/Hide Details</button> <!-- TODO (E4): onclick -->
+				<div id="details">
+					<p>Registration closes Friday at 5pm. Bring your RIT ID.</p>
+				</div>
+				<p id="hoverText">Hover over me for a random color.</p> <!-- TODO (E5): onmouseover / onmouseout -->
+			</section>
+
+			<hr>
+
+			<!-- ===== Part F ===== -->
+			<section id="formSection">
+				<h2>Sign Up</h2>
+				<!-- TODO (F): onsubmit -->
+				<form name="signupForm" action="#" method="post">
+					<p>Name: <input type="text" name="fullName"> <span class="error" id="nameError"></span></p>
+					<p>Email: <input type="text" name="email"> <span class="error" id="emailError"></span></p>
+					<p>Age: <input type="text" name="age"> <span class="error" id="ageError"></span></p>
+					<p>Year:
+						<input type="radio" name="year" value="1" id="y1"><label for="y1">1st</label>
+						<input type="radio" name="year" value="2" id="y2"><label for="y2">2nd</label>
+						<input type="radio" name="year" value="3" id="y3"><label for="y3">3rd</label>
+						<input type="radio" name="year" value="4" id="y4"><label for="y4">4th</label>
+						<span class="error" id="yearError"></span>
+					</p>
+					<p>Major:
+						<select name="major">
+							<option value="">-- Choose --</option>
+							<option value="CIT">Computing &amp; IT</option>
+							<option value="CS">Computer Science</option>
+							<option value="SE">Software Engineering</option>
+							<option value="WMC">Web &amp; Mobile Computing</option>
+						</select>
+						<span class="error" id="majorError"></span>
+					</p>
+					<p><input type="checkbox" name="agree" id="agree"><label for="agree">I agree to the event rules</label>
+						<span class="error" id="agreeError"></span></p>
+					<p><input type="submit" value="Sign Up"></p>
+					<p id="formMsg"></p>
+				</form>
+			</section>
+
+			<p style="height: 400px;"><!-- extra space so you can test scrolling --></p>
+		</main>
+	</div>
+
+	<a href="#topbar" id="toTop">Back to top</a>
+
+</body>
+</html>

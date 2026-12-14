@@ -1,0 +1,9 @@
+/* Hithashree Rayachoti */
+/* 10/4/2026 */
+/* ISTE240 Exercise 4 - stylesheet */
+
+/* moves everything over a bit and changes the font */
+body {
+	margin-left: 100px;
+	font-family: Arial, sans-serif;
+}
